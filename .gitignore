@@ -1,20 +1,11 @@
 # Secrets and local configuration
 .env
-.env.*
-!.env.example
+
 
 # Python environments, bytecode, and tool caches
 .venv/
-venv/
-env/
 __pycache__/
-*.py[cod]
-*.pyd
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+
 
 # R session and project-local state
 .Rhistory
@@ -24,11 +15,9 @@ htmlcov/
 
 # IDE and operating-system files
 .vscode/
-.idea/
-.DS_Store
 Thumbs.db
 Desktop.ini
-~$*
+
 
 # Local Codex/agent configuration
 .agents/
