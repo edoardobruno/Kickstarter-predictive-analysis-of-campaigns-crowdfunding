@@ -1,0 +1,7 @@
+# Data processing
+pandas
+numpy
+
+# Web scraping and browser automation
+playwright
+selenium
